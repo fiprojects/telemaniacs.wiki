@@ -12,8 +12,8 @@ Every user can subscribe to his favorite channels or transmissions.
 
 ### User Actions
 * Create/manage personal account
-* Show all channels of specific type
-* Show all transmissions of specific type
+* Show all channels of a specific type
+* Show all transmissions of a specific type
 * Search channels/transmissions by name
 * Show details of a transmission
 * Subscribe to favorite channels (requires login)
