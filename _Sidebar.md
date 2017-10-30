@@ -5,6 +5,6 @@
   * [Class Diagram](https://github.com/cyanteam/telemaniacs/wiki/Class-Diagram)
 
 ### Internals
-* [Team Dashboard (CZ)](https://github.com/cyanteam/telemaniacs/wiki/Team-Dashboard)
-* [Git Workflow (CZ)](https://github.com/cyanteam/telemaniacs/wiki/Git-Workflow)
+* [Team Dashboard](https://github.com/cyanteam/telemaniacs/wiki/Team-Dashboard) (CZ)
+* [Git Workflow](https://github.com/cyanteam/telemaniacs/wiki/Git-Workflow) (CZ)
 * [Used Technologies](https://github.com/cyanteam/telemaniacs/wiki/Used-Technologies)
