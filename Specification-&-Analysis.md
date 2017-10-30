@@ -12,6 +12,7 @@ Every user can subscribe to his favorite channels or transmissions.
 
 ### User Actions
 * Create/manage personal account
+* Show TV schedule
 * Show all channels of a specific type
 * Show all transmissions of a specific type
 * Search channels/transmissions by name
