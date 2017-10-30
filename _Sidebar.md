@@ -1,0 +1,1 @@
+* [Assignment](https://github.com/cyanteam/telemaniacs/wiki/Assignment)
