@@ -3,4 +3,5 @@
 * [Specification & Analysis](https://github.com/cyanteam/telemaniacs/wiki/Project-Specification-&-Analysis)
 
 ### Internals
+* [Team Dashboard (CZ)](https://github.com/cyanteam/telemaniacs/wiki/Team-Dashboard)
 * [Git Workflow (CZ)](https://github.com/cyanteam/telemaniacs/wiki/Git-Workflow)
