@@ -2,7 +2,6 @@ Rozdělení podúkolů: https://github.com/cyanteam/telemaniacs/issues
 
 # Milestone 1
 
-## Podúlohy
 | *Podúloha* | *Interní deadline* | *Poznámka* |
 |---|---|---|
 | Návrh a analýza | 23. 10. 2017 | Vytvoření Use Case a Class diagramu |
