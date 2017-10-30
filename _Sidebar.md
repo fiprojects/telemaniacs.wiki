@@ -1,6 +1,7 @@
 * [Home](https://github.com/cyanteam/telemaniacs/wiki)
 * [Assignment](https://github.com/cyanteam/telemaniacs/wiki/Assignment)
 * [Specification & Analysis](https://github.com/cyanteam/telemaniacs/wiki/Specification-&-Analysis)
+  * [Use Case Diagram](https://github.com/cyanteam/telemaniacs/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/cyanteam/telemaniacs/wiki/Class-Diagram)
 
 ### Internals
