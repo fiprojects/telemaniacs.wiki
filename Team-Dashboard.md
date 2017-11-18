@@ -1,5 +1,16 @@
 Rozdělení podúkolů: https://github.com/cyanteam/telemaniacs/issues
 
+# Milestone 2
+
+
+## Pátek 17. 11. 2017
+* Projekt byl rozčleněn na moduly:
+   * `persistence` - obsahuje entity a DAO, vznikl přejmenováním původního modulu `core`
+   * `service` - implementace služeb a fasád
+   * `api` - rozhraní fasád a DTO
+
+***
+
 # Milestone 1
 
 | *Podúloha* | *Interní deadline* | *Poznámka* |
