@@ -16,6 +16,7 @@ Rozdělení podúkolů: https://github.com/cyanteam/telemaniacs/issues
 * **Basic services** - implementujte rozhraní služeb, základní CRUD operace ve službách (s využitím DAO); případně doplňte potřebné DAO metody
   * Transmission service je rozdělena na část pokrývající 1) Transmission a 2) TransmissionOccurrence
 * **Additional business logic in services** - implementace metod s business logikou
+* **DTOs and façades** - standardně budou fasády pro user, channel a transmission service; pro voting, favorite channels/transmissions vznikne společná fasáda user profile, zapouzdřující interakci uživatele s kanálem/přenosem
 
 ## Pátek 17. 11. 2017
 * Projekt byl rozčleněn na moduly:
