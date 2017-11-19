@@ -31,4 +31,4 @@ This service covers both Transmission and Transmission Occurrences. The reason i
   * **followTransmission**
   * **unfollowTransmission**
   * **getFavoriteTransmissionsByUser**
-  * **getUpcomingFavoriteTransmissionsByUser** - get upcoming favorite transmissions (in some reasonable time span)
+  * **getUpcomingFavoriteTransmissionsByUser** - get upcoming favorite transmissions (maximum time span shall be specified)
