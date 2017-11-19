@@ -1,3 +1,3 @@
-**[Show Full-sized Diagram](https://raw.githubusercontent.com/cyanteam/internals/618dd1115882b72c397d627fdd61290c00e428db/UML/Entity%20Class%20Diagram.jpg)**
+**[Show Full-sized Diagram](https://raw.githubusercontent.com/cyanteam/internals/b5a14ba0dfbd07d9879191ffd77e30c082493ca2/UML/Entity%20Class%20Diagram.jpg)**
 
-![Class Diagram](https://raw.githubusercontent.com/cyanteam/internals/618dd1115882b72c397d627fdd61290c00e428db/UML/Entity%20Class%20Diagram.jpg)
+![Class Diagram](https://raw.githubusercontent.com/cyanteam/internals/b5a14ba0dfbd07d9879191ffd77e30c082493ca2/UML/Entity%20Class%20Diagram.jpg)
