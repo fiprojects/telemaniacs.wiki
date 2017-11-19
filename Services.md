@@ -17,16 +17,18 @@ This service covers both Transmission and Transmission Occurrences. The reason i
   * **getVotings** - gets all votings for the transmission
   * **getAverageVoting** - gets average numeric voting for the transmission
 
-### User Profile Service
-This service covers an user profile, i. e. user's interaction with channels and transmissions.
+### Voting Service
+* Methods encapsulating DAO logic: createVoting, updateVoting, removeVoting, getVotingsByTransmission, getVotingsByUser
+
+### Favorite Channels Service
 * Business logic methods:
   * **followChannel** - add channel to user favorites
   * **unfollowChannel** - remove channel from user favorites
   * **getFavoriteChannels** - get all users favorite channels
+
+### Favorite Transmissions Service
+* Business logic methods:
   * **followTransmission**
   * **unfollowTransmission**
-  * **getFavoriteTransmissions**
-  * **getUpcomingFavoriteTransmissions** - get upcoming favorite transmissions (in some reasonable time span)
-  * **getVotings**
-  * **addVoting**
-  * **updateVoting**
+  * **getFavoriteTransmissionsByUser**
+  * **getUpcomingFavoriteTransmissionsByUser** - get upcoming favorite transmissions (in some reasonable time span)
