@@ -3,6 +3,7 @@
 * [Specification & Analysis](https://github.com/cyanteam/telemaniacs/wiki/Specification-&-Analysis)
   * [Use Case Diagram](https://github.com/cyanteam/telemaniacs/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/cyanteam/telemaniacs/wiki/Class-Diagram)
+  * [Services](https://github.com/cyanteam/telemaniacs/wiki/Services)
 
 ### Internals
 * [Team Dashboard](https://github.com/cyanteam/telemaniacs/wiki/Team-Dashboard) (CZ)
