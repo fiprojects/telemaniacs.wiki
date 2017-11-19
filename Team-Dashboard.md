@@ -2,6 +2,20 @@ Rozdělení podúkolů: https://github.com/cyanteam/telemaniacs/issues
 
 # Milestone 2
 
+| *Podúloha* | *Interní deadline* | *Poznámka* |
+|---|---|---|
+| [Kontrola návrhu služeb](https://github.com/cyanteam/telemaniacs/wiki/Services) | 20. 11. 2017 | |
+| [Basic services](https://github.com/cyanteam/telemaniacs/milestone/8) | 22. 11. 2017 | |
+| [Additional business logic in services](https://github.com/cyanteam/telemaniacs/milestone/7) | 24. 11. 2017 | |
+| [DTOs and façades](https://github.com/cyanteam/telemaniacs/milestone/9) | 24. 11. 2017 | |
+| [Unit tests](https://github.com/cyanteam/telemaniacs/milestone/10) | 25. 11. 2017 | |
+| [Internal review](https://github.com/cyanteam/telemaniacs/milestone/11) | 27. 11. 2017 | |
+
+## Sobota 18. 11. 2017
+* Na stránce [Services](https://github.com/cyanteam/telemaniacs/wiki/Services) je předběžný návrh služeb, je nutné zkontrolovat
+* **Basic services** - implementujte rozhraní služeb, základní CRUD operace ve službách (s využitím DAO); případně doplňte potřebné DAO metody
+  * Transmission service je rozdělena na část pokrývající 1) Transmission a 2) TransmissionOccurrence
+* **Additional business logic in services** - implementace metod s business logikou
 
 ## Pátek 17. 11. 2017
 * Projekt byl rozčleněn na moduly:
