@@ -9,7 +9,7 @@
 
 ### Transmission Service
 This service covers both Transmission and Transmission Occurrences. The reason is Transmission Occurrence is an integral part of Transmission and cannot, in business logic, exist separately.
-* Methods encapsulating DAO logic: createTransmission, updateTransmission, removeTransmission, getTransmissionById, getTransmissionByName
+* Methods encapsulating DAO logic: createTransmission, updateTransmission, removeTransmission, getTransmissionById, getTransmissionByName, getTransmissionByType
 * Methods encapsulating DAO logic for Transmission Occurrences: addOccurrence, updateOccurrence, removeOccurrence
 * Business logic methods:
   * **getOccurrences** - gets all occurrences of the transmission, incl. occurrences in history
