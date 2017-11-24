@@ -32,7 +32,7 @@ Rozdělení podúkolů: https://github.com/cyanteam/telemaniacs/issues
 | Návrh a analýza | 23. 10. 2017 | Vytvoření Use Case a Class diagramu |
 | [Entity+DAO](https://github.com/cyanteam/telemaniacs/milestone/2) | 27. 10. 2017 | |
 | [Unit tests](https://github.com/cyanteam/telemaniacs/milestone/6) | 29. 10. 2017 | |
-| [Internal review](https://github.com/cyanteam/telemaniacs/milestone/5) | 30. 10. 2017 | |
+| Internal review | Průběžně | |
 
 ## Sobota 28. 10. 2017
 * Na GitHubu jsem do Issues sepsal review/doporučení. Nemusím mít ve všem pravdu, není vše nutné udělat a je možné, že jsem něco přehlídl. Komentáře ke Code Review pište přímo pod dané Issue, ať se neztrácíme v konverzaci.
