@@ -9,7 +9,7 @@ Rozdělení podúkolů: https://github.com/cyanteam/telemaniacs/issues
 | [Additional business logic in services](https://github.com/cyanteam/telemaniacs/milestone/7) | 24. 11. 2017 | |
 | [DTOs and façades](https://github.com/cyanteam/telemaniacs/milestone/9) | 24. 11. 2017 | |
 | [Unit tests](https://github.com/cyanteam/telemaniacs/milestone/10) | 25. 11. 2017 | |
-| [Internal review](https://github.com/cyanteam/telemaniacs/milestone/11) | 27. 11. 2017 | |
+| Internal review | Průběžně | |
 
 ## Sobota 18. 11. 2017
 * Na stránce [Services](https://github.com/cyanteam/telemaniacs/wiki/Services) je předběžný návrh služeb, je nutné zkontrolovat
