@@ -11,6 +11,10 @@ Rozdělení podúkolů: https://github.com/cyanteam/telemaniacs/issues
 | [Unit tests](https://github.com/cyanteam/telemaniacs/milestone/10) | 25. 11. 2017 | |
 | Internal review | Průběžně | |
 
+## Pátek 24. 11. 2017
+* Rozhodil jsem zbytek úloh
+* Výjimky při persistenci na DAO vrstvě jsou odchytávány filtrem a automaticky baleny do `DataAccessException`, není nutné tyto výjimky explicitně zpracovávat
+
 ## Sobota 18. 11. 2017
 * Na stránce [Services](https://github.com/cyanteam/telemaniacs/wiki/Services) je předběžný návrh služeb, je nutné zkontrolovat
 * **Basic services** - implementujte rozhraní služeb, základní CRUD operace ve službách (s využitím DAO); případně doplňte potřebné DAO metody
