@@ -11,6 +11,11 @@ Rozdělení podúkolů: https://github.com/cyanteam/telemaniacs/issues
 | [Unit tests](https://github.com/cyanteam/telemaniacs/milestone/10) | 25. 11. 2017 | |
 | Internal review | Průběžně | |
 
+## Sobota 25. 11. 2017
+* Bude dobré ještě vytvořit ScheduleService (budeme to tak jako tak potřebovat, i když by to šlo udělat na úrovni fasády)
+* Pokud to nestíháme, můžeme to udělat až při 3. milestonu, není to zásadní funkcionalita a ostatní úkoly budeme mít splněné
+* Přidal jsem popis některých minislužeb
+
 ## Pátek 24. 11. 2017
 * Rozhodil jsem zbytek úloh
 * Výjimky při persistenci na DAO vrstvě jsou odchytávány filtrem a automaticky baleny do `DataAccessException`, není nutné tyto výjimky explicitně zpracovávat
