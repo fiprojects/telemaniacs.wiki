@@ -33,6 +33,11 @@ This service covers both Transmission and Transmission Occurrences. The reason i
   * **getFavoriteTransmissionsByUser**
   * **getUpcomingFavoriteTransmissionsByUser** - get upcoming favorite transmissions (maximum time span shall be specified)
 
+ ### Schedule Service
+ * Business logic methods:
+   * **getSchedule** - get schedule for specified list of channel and specified date time range
+   * **getUserSchedule** - getSchedule for specified user and specified date time range
+
 ### Helper Services
 * ObjectMapperService - maps one object to another (for DAO <-> DTO)
 * DateTimeService - for getting date time rather than by direct usage of LocalDateTime, for better testability
