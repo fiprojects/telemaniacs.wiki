@@ -12,7 +12,8 @@ Rozdělení podúkolů: https://github.com/cyanteam/telemaniacs/issues
 | Internal review | Průběžně | |
 
 ## Sobota 25. 11. 2017
-* Bude dobré ještě vytvořit ScheduleFaçade s metodami getSchedule a getUserSchedule (budou brát seznam kanálů a časové rozmezí)
+* Bude dobré ještě vytvořit ScheduleService (budeme to tak jako tak potřebovat, i když by to šlo udělat na úrovni fasády)
+* Pokud to nestíháme, můžeme to udělat až při 3. milestonu, není to zásadní funkcionalita a ostatní úkoly budeme mít splněné
 * Přidal jsem popis některých minislužeb
 
 ## Pátek 24. 11. 2017
