@@ -37,3 +37,8 @@ This service covers both Transmission and Transmission Occurrences. The reason i
 * Business logic methods:
   * **getSchedule** - get schedule for specified list of channel and specified date time range
   * **getUserSchedule** - getSchedule for specified user and specified date time range
+
+### Helper Services
+* ObjectMapperService - maps one object to another (for DAO <-> DTO)
+* DateTimeService - for getting date time rather than by direct usage of LocalDateTime, for better testability
+* StatisticsService - calculates simple statistics, for more complex business functionality demonstration
