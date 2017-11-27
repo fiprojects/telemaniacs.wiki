@@ -11,6 +11,10 @@ Rozdělení podúkolů: https://github.com/cyanteam/telemaniacs/issues
 | [Unit tests](https://github.com/cyanteam/telemaniacs/milestone/10) | 25. 11. 2017 | |
 | Internal review | Průběžně | |
 
+## Pondělí 27. 11. 2017
+* Výjimky při persistenci na DAO vrstvě jsou ošetřeny postprocessorem
+* ConstraintViolationException není vyhazován na DAO vrstvě (Hibernate Validator toto provádí před persistencí)
+
 ## Sobota 25. 11. 2017
 * Bude dobré ještě vytvořit ScheduleService (služba pro získávání TV programu pro určitý seznam kanálů a časový rozsah)
 * ScheduleFacade bude obsahovat metodu, jako ScheduleService + getUserSchedule pro daného uživatele
