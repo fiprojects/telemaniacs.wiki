@@ -1,3 +1,4 @@
+![](https://raw.githubusercontent.com/cyanteam/internals/master/Logo.png)
 Welcome to **Telemaniacs** project by Cyan Team.
 
 ## Team Members
