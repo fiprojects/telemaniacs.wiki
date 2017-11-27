@@ -4,6 +4,8 @@
   * [Use Case Diagram](https://github.com/cyanteam/telemaniacs/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/cyanteam/telemaniacs/wiki/Class-Diagram)
   * [Services](https://github.com/cyanteam/telemaniacs/wiki/Services)
+* User Interface
+  * [Pages](https://github.com/cyanteam/telemaniacs/wiki/Pages)
 
 ### Internals
 * [Team Dashboard](https://github.com/cyanteam/telemaniacs/wiki/Team-Dashboard) (CZ)
