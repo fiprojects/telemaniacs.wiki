@@ -4,13 +4,11 @@ Rozdělení podúkolů: https://github.com/cyanteam/telemaniacs/issues
 
 | *Podúloha* | *Interní deadline* | *Poznámka* |
 |---|---|---|
-| [Kontrola návrhu služeb](https://github.com/cyanteam/telemaniacs/wiki/Services) | 20. 11. 2017 | |
-| [Basic services](https://github.com/cyanteam/telemaniacs/milestone/8) | 22. 11. 2017 | |
-| [Additional business logic in services](https://github.com/cyanteam/telemaniacs/milestone/7) | 24. 11. 2017 | |
-| [DTOs and façades](https://github.com/cyanteam/telemaniacs/milestone/9) | 24. 11. 2017 | |
-| User Test | 25. 11. 2017 | |
+| [REST API](https://github.com/cyanteam/telemaniacs/milestone/11) | 3. 12. 2017 | |
+| [User Interface](https://github.com/cyanteam/telemaniacs/milestone/12) | 14. 12. 2017 | |
+| Testování a doplnění chybějících náležitostí | **16. 12. 2017** | |
 
-Podrobné popisy uživatelského rozhraní jsou k dispozici ve Wiki, v sekci User Interface.
+* Podrobné popisy uživatelského rozhraní jsou k dispozici ve Wiki, v sekci User Interface.
 
 # Milestone 2
 
