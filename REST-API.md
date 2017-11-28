@@ -16,16 +16,16 @@
 * `GET /{id}` - get by ID (1)
 * `GET /{id}/votings` - get votings (1)
 * `GET /{id}/rank` - get average rank (1)
-* `GET /name/{name}` - get by name (1)
-* `GET /type/{type}` - get by type (1)
+* `GET /name/{name}` - get by name (4)
+* `GET /type/{type}` - get by type (4)
 * `POST /add` - create (2)
 * `PUT /{id}` - update (2)
 * `DELETE /{id}` - remove (2)
 * `POST /occurrence/add` - create occurrence (3)
 * `PUT /occurrence/{occurrenceId}` - update occurrence (3)
 * `DELETE /occurrence/{occurrenceId}` - remove occurrence (3)
-* `POST /{id}/follow` - follow (2)
-* `POST /{id}/unfollow` - unfollow (2)
+* `POST /{id}/follow` - follow (1)
+* `POST /{id}/unfollow` - unfollow (1)
 
 ### Service `/user-profile`
 * `GET /{userId}/upcoming` - upcoming transmissions
