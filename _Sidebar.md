@@ -5,6 +5,7 @@
   * [Class Diagram](https://github.com/cyanteam/telemaniacs/wiki/Class-Diagram)
   * [Services](https://github.com/cyanteam/telemaniacs/wiki/Services)
 * User Interface
+  * [REST API](https://github.com/cyanteam/telemaniacs/wiki/REST-API)
   * [Pages](https://github.com/cyanteam/telemaniacs/wiki/Pages)
   * [Admin Pages](https://github.com/cyanteam/telemaniacs/wiki/Admin-Pages)
   * [Wireframe](https://github.com/cyanteam/internals/raw/master/Wireframe.pdf)
