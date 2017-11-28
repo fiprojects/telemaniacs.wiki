@@ -8,8 +8,7 @@ Rozdělení podúkolů: https://github.com/cyanteam/telemaniacs/issues
 | [Basic services](https://github.com/cyanteam/telemaniacs/milestone/8) | 22. 11. 2017 | |
 | [Additional business logic in services](https://github.com/cyanteam/telemaniacs/milestone/7) | 24. 11. 2017 | |
 | [DTOs and façades](https://github.com/cyanteam/telemaniacs/milestone/9) | 24. 11. 2017 | |
-| [Unit tests](https://github.com/cyanteam/telemaniacs/milestone/10) | 25. 11. 2017 | |
-| Internal review | Průběžně | |
+| User Test | 25. 11. 2017 | |
 
 Podrobné popisy uživatelského rozhraní jsou k dispozici ve Wiki, v sekci User Interface.
 
