@@ -9,7 +9,15 @@ Rozdělení podúkolů: https://github.com/cyanteam/telemaniacs/issues
 | [Administration](https://github.com/cyanteam/telemaniacs/milestone/13) | 14. 12. 2017 | |
 | Testování a doplnění chybějících náležitostí | **16. 12. 2017** | |
 
-* Podrobné popisy uživatelského rozhraní jsou k dispozici ve Wiki, v sekci User Interface.
+* Podrobné popisy REST API a uživatelského rozhraní jsou k dispozici ve Wiki, v sekci User Interface.
+* **Rozdělení úloh** - každý udělá:
+  * 1x controller + view + odpovídající část REST API
+  * 1x administrace (add & update) + odpovídající část REST API
+  * Jedno z:
+     * Autentizace
+     * Notifikace
+     * Zbytek administrace (list & delete)
+     * Zbytek view a REST API
 
 # Milestone 2
 
