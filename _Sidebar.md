@@ -7,6 +7,7 @@
 * User Interface
   * [Pages](https://github.com/cyanteam/telemaniacs/wiki/Pages)
   * [Admin Pages](https://github.com/cyanteam/telemaniacs/wiki/Admin-Pages)
+  * [Wireframe](https://github.com/cyanteam/internals/raw/master/Wireframe.pdf)
 
 ### Internals
 * [Team Dashboard](https://github.com/cyanteam/telemaniacs/wiki/Team-Dashboard) (CZ)
