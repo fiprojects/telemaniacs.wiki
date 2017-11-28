@@ -5,7 +5,8 @@ Rozdělení podúkolů: https://github.com/cyanteam/telemaniacs/issues
 | *Podúloha* | *Interní deadline* | *Poznámka* |
 |---|---|---|
 | [REST API](https://github.com/cyanteam/telemaniacs/milestone/11) | 3. 12. 2017 | |
-| [User Interface](https://github.com/cyanteam/telemaniacs/milestone/12) | 14. 12. 2017 | |
+| [User Interface](https://github.com/cyanteam/telemaniacs/milestone/12) | 10. 12. 2017 | |
+| [Administration](https://github.com/cyanteam/telemaniacs/milestone/13) | 14. 12. 2017 | |
 | Testování a doplnění chybějících náležitostí | **16. 12. 2017** | |
 
 * Podrobné popisy uživatelského rozhraní jsou k dispozici ve Wiki, v sekci User Interface.
