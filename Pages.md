@@ -6,7 +6,7 @@
 * Date of the schedule can be switched.
 
 ### Actions
-Switch between my channels/all channels, switch between dates
+Switch between my channels/all channels, switch between dates, notifications of upcoming favorite transmissions
 
 ### Links to other responsibilities
 Follow channel, follow transmission
