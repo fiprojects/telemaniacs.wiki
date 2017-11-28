@@ -4,28 +4,28 @@
 * `GET /user/{userId}[/date/{date}]` - get schedule for user
 
 ### Service `/channel`
-* `GET /` - get all channels
-* `GET /type/{type}` - get by type
-* `POST /add` - create
-* `PUT /{id}` - update
-* `DELETE /{id}` - remove
-* `POST /{id}/follow` - follow
-* `POST /{id}/unfollow` - unfollow
+* `GET /` - get all channels (1)
+* `GET /type/{type}` - get by type (1)
+* `POST /add` - create (2)
+* `PUT /{id}` - update (2)
+* `DELETE /{id}` - remove (2)
+* `POST /{id}/follow` - follow (1)
+* `POST /{id}/unfollow` - unfollow (1)
 
 ### Service `/transmission`
-* `GET /{id}` - get by ID
-* `GET /{id}/votings` - get votings
-* `GET /{id}/rank` - get average rank
-* `GET /name/{name}` - get by name
-* `GET /type/{type}` - get by type
-* `POST /add` - create
-* `PUT /{id}` - update
-* `DELETE /{id}` - remove
-* `POST /occurrence/add` - create
-* `PUT /occurrence/{occurrenceId}` - update occurrence
-* `DELETE /occurrence/{occurrenceId}` - remove occurrence
-* `POST /{id}/follow` - follow
-* `POST /{id}/unfollow` - unfollow
+* `GET /{id}` - get by ID (1)
+* `GET /{id}/votings` - get votings (1)
+* `GET /{id}/rank` - get average rank (1)
+* `GET /name/{name}` - get by name (1)
+* `GET /type/{type}` - get by type (1)
+* `POST /add` - create (2)
+* `PUT /{id}` - update (2)
+* `DELETE /{id}` - remove (2)
+* `POST /occurrence/add` - create occurrence (3)
+* `PUT /occurrence/{occurrenceId}` - update occurrence (3)
+* `DELETE /occurrence/{occurrenceId}` - remove occurrence (3)
+* `POST /{id}/follow` - follow (2)
+* `POST /{id}/unfollow` - unfollow (2)
 
 ### Service `/user-profile`
 * `GET /{userId}/upcoming` - upcoming transmissions
