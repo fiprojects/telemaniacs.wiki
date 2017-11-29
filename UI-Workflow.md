@@ -4,8 +4,8 @@ Ve složce `/web/src/main/webapp/app` je podsložka `common` se souborem `common
 
 ## Jmenné konvence
 * Kontrolery pojmenováváme jako **název celku + akce + controller** (např. ChannelAddController) a umisťujeme je do souboru **app/název celku/akce.js** (např. app/channel/add.js).
-* Komponenty přidáváme do složky logického celku a jako příponu zvolíme `.component.js` (např. hello-world.component.js). Společné komponenty přidáváme do složky `common`.
-* Šablony přidáváme do složky logického celku a jako příponu zvolíme `.template.html`. Společné šablony taktéž přidáváme do složky `common`.
+* Společné komponenty přidáváme do `common.js`. Komponenty specifické pro logický celek můžeme přidat do stejného souboru jako kontroler.
+* Šablony přidáváme do složky logického celku a jako příponu zvolíme `.template.html`. Společné šablony přidáváme do složky `common`.
 
 ## Přidání nové stránky
 1. Vytvoříme odpovídající kontroler (popřípadě komponenty a views).
