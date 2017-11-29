@@ -13,4 +13,5 @@
 ### Internals
 * [Team Dashboard](https://github.com/cyanteam/telemaniacs/wiki/Team-Dashboard) (CZ)
 * [Git Workflow](https://github.com/cyanteam/telemaniacs/wiki/Git-Workflow) (CZ)
+* [AngularJS Workflow](https://github.com/cyanteam/telemaniacs/wiki/AngularJS-Workflow) (CZ)
 * [Used Technologies](https://github.com/cyanteam/telemaniacs/wiki/Used-Technologies)
