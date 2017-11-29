@@ -10,7 +10,7 @@ Rozdělení podúkolů: https://github.com/cyanteam/telemaniacs/issues
 | Testování a doplnění chybějících náležitostí | **16. 12. 2017** | |
 
 ## Středa 29. 11. 2017
-Informace o struktuře projektu pro AngularJS viz [odpovídající stránka](https://github.com/cyanteam/telemaniacs/wiki/AngularJS-Workflow).
+Informace o struktuře projektu pro UI viz [odpovídající stránka](https://github.com/cyanteam/telemaniacs/wiki/UI-Workflow).
 
 ## Pondělí 27. 11. 2017
 * Podrobné popisy REST API a uživatelského rozhraní jsou k dispozici ve Wiki, v sekci User Interface.
