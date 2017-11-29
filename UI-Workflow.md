@@ -1,0 +1,1 @@
+Soubory pro uživatelské rozhraní jsou umístěny ve složce `/web/src/main/webapp`.
