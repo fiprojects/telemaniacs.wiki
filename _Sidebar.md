@@ -9,9 +9,9 @@
   * [Pages](https://github.com/cyanteam/telemaniacs/wiki/Pages)
   * [Admin Pages](https://github.com/cyanteam/telemaniacs/wiki/Admin-Pages)
   * [Wireframe](https://github.com/cyanteam/internals/raw/master/Wireframe.pdf)
+  * [UI Workflow](https://github.com/cyanteam/telemaniacs/wiki/UI-Workflow) (CZ)
 
 ### Internals
 * [Team Dashboard](https://github.com/cyanteam/telemaniacs/wiki/Team-Dashboard) (CZ)
 * [Git Workflow](https://github.com/cyanteam/telemaniacs/wiki/Git-Workflow) (CZ)
-* [AngularJS Workflow](https://github.com/cyanteam/telemaniacs/wiki/AngularJS-Workflow) (CZ)
 * [Used Technologies](https://github.com/cyanteam/telemaniacs/wiki/Used-Technologies)
