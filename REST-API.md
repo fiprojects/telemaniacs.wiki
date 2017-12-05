@@ -5,10 +5,11 @@
 
 ### Service `/channel`
 * `GET /` - get all channels (1)
+* `GET /{id}` - get channel (2)
 * `GET /type/{type}` - get by type (1)
 * `POST /add` - create (2)
 * `PUT /{id}` - update (2)
-* `DELETE /{id}` - remove (2)
+* `DELETE /{id}` - remove (1)
 * `POST /{id}/follow` - follow (1)
 * `POST /{id}/unfollow` - unfollow (1)
 
