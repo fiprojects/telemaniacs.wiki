@@ -1,6 +1,5 @@
 ### Service `/schedule`
-(default date = today)
-* `GET /[date/{date}]` - get schedule for all channels
+* `GET /date/{date}` - get schedule for all channels for specified date
 * `GET /user/{userId}[/date/{date}]` - get schedule for user
 
 ### Service `/channel`
