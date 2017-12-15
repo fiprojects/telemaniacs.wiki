@@ -5,10 +5,10 @@
 
 ### Service `/channel`
 * `GET /` - get all channels (1)
-* `GET /{id}` - get channel (2)
+* `GET /{id}` - get channel [DONE]
 * `GET /type/{type}` - get by type (1)
-* `POST /add` - create (2)
-* `PUT /{id}` - update (2)
+* `POST /add` - create [DONE]
+* `PUT /{id}` - update [DONE]
 * `DELETE /{id}` - remove (1)
 * `POST /{id}/follow` - follow (1)
 * `POST /{id}/unfollow` - unfollow (1)
@@ -29,7 +29,7 @@
 * `POST /{id}/unfollow` - unfollow (1)
 
 ### Service `/user-profile`
-* `GET /{userId}/upcoming` - upcoming transmissions
-* `PUT /{userId/vote-for/{transmissionId}` - add/update vote
-* `GET /{userId}/channels` - user's favorite channels
-* `GET /{userId}/transmissions` - user's favorite transmissions
+* `GET /{userId}/upcoming-{timespan}` - upcoming transmissions [DONE]
+* `PUT /{userId/vote-for/{transmissionId}` - add/update vote [DONE]
+* `GET /{userId}/channels` - user's favorite channels [DONE]
+* `GET /{userId}/transmissions` - user's favorite transmissions [DONE]
