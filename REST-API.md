@@ -9,8 +9,8 @@
 * `POST /add` - create [DONE]
 * `PUT /{id}` - update [DONE]
 * `DELETE /{id}` - remove (1)
-* `POST /{id}/follow` - follow (1)
-* `POST /{id}/unfollow` - unfollow (1)
+* `POST /{userId}/follow/{channelId}` - follow (1)
+* `POST /{userId}/unfollow/{channelId}` - unfollow (1)
 
 ### Service `/transmission`
 * `GET /{id}` - get by ID (1)
