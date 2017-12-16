@@ -3,14 +3,14 @@
 * `GET /user/{userId}/date/{date}` - get schedule for user [DONE]
 
 ### Service `/channel`
-* `GET /` - get all channels (1)
+* `GET /` - get all channels [DONE]
 * `GET /{id}` - get channel [DONE]
-* `GET /type/{type}` - get by type (1)
+* `GET /type/{type}` - get by type [DONE]
 * `POST /add` - create [DONE]
 * `PUT /{id}` - update [DONE]
-* `DELETE /{id}` - remove (1)
-* `POST /{userId}/follow/{channelId}` - follow (1)
-* `POST /{userId}/unfollow/{channelId}` - unfollow (1)
+* `DELETE /{id}` - remove [DONE]
+* `POST /{userId}/follow/{channelId}` - follow [DONE]
+* `POST /{userId}/unfollow/{channelId}` - unfollow [DONE]
 
 ### Service `/transmission`
 * `GET /{id}` - get by ID [DONE]
