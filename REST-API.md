@@ -13,13 +13,13 @@
 * `POST /{userId}/unfollow/{channelId}` - unfollow (1)
 
 ### Service `/transmission`
-* `GET /{id}` - get by ID (1)
+* `GET /{id}` - get by ID [DONE]
 * `GET /{id}/votings` - get votings (1)
 * `GET /{id}/rank` - get average rank (1)
 * `GET /name/{name}` - get by name (4)
 * `GET /type/{type}` - get by type (4)
-* `POST /add` - create (2)
-* `PUT /{id}` - update (2)
+* `POST /add` - create [DONE]
+* `PUT /{id}` - update [DONE]
 * `DELETE /{id}` - remove (2)
 * `POST /occurrence/add` - create occurrence (3)
 * `PUT /occurrence/{occurrenceId}` - update occurrence (3)
