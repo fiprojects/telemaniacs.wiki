@@ -1,6 +1,6 @@
 ### Service `/schedule`
-* `GET /date/{date}` - get schedule for all channels for specified date
-* `GET /user/{userId}[/date/{date}]` - get schedule for user
+* `GET /date/{date}` - get schedule for all channels for specified date [DONE]
+* `GET /user/{userId}/date/{date}` - get schedule for user [DONE]
 
 ### Service `/channel`
 * `GET /` - get all channels (1)
