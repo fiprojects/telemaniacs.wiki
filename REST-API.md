@@ -20,7 +20,7 @@
 * `GET /type/{type}` - get by type [DONE]
 * `POST /add` - create [DONE]
 * `PUT /{id}` - update [DONE]
-* `DELETE /{id}` - remove (2)
+* `DELETE /{id}` - remove [DONE]
 * `POST /occurrence/add` - create occurrence [DONE]
 * `PUT /occurrence/{occurrenceId}` - update occurrence [DONE]
 * `DELETE /occurrence/{occurrenceId}` - remove occurrence [DONE]
